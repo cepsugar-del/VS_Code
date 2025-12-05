@@ -1,0 +1,21 @@
+body{
+  padding: 25px;
+  background-color: #000038;
+}
+.p {
+  color: #BBBBBB;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.t{
+  color: #BBBBBB;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.table{
+  color: #BBBBBB;
+  font-size: small;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+.title{
+	color: #FFFFFF;
+	font-family: Consolas, Helvetica, sans-serif
+}
